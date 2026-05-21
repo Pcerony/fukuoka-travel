@@ -2,7 +2,7 @@
   <div id="app">
     <AppHeader />
     <div class="app-content">
-      <Transition name="view">
+      <Transition name="view" mode="out-in">
         <EventMap v-if="activeTab === 'map'" key="map" />
         <EventCalendar v-else-if="activeTab === 'calendar'" key="calendar" />
       </Transition>
